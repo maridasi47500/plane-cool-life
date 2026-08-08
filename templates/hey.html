@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block montitre %}
+debut de mes mots: bienvenue dans cool life
+{% endblock %}
+{% block content %}
+<h1># cool-life</h1>
+{% for x in users | reverse %}
+ <li>{{ x["first_name"]  }}</li>
+
+{% endfor %} 
+fin de mes mots : bienvenue remplis tes informations ajouter une image, et tagger la photo, et envoyer un email
+{% endblock %}
+{% block liens %}
+<a href="/">welcome</a>
+{% endblock %}
+<a href="/add_one_user"> add one user</a><a href="/add_one_country"> add one country</a><a href="/add_one_photo"> add one photo</a><a href="/add_one_peoplepic"> add one peoplepic</a>
